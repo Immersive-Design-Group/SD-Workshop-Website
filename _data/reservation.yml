@@ -27,7 +27,7 @@ equipment:
     model: "P1S"
     image: "/assets/images/Equipments/bambulabP1S"
     link: "/equipment/bambu-x1e/"
-    status: "working"
+    status: "broken"
   - id: "eq3"
     name: "3D PRINTER 3"
     model: "P1S"
